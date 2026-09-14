@@ -18,10 +18,12 @@ Passionné par la programmation et les nouvelles technologies, je m’investis d
 
 ### 💻 Frontend
 - ⚛️ React  
-- 🟨 JavaScript (ES6+)  
+- 🅰️ Angular
+- 🟨 JavaScript / TypeScript
 - 🎨 HTML5 | CSS3  
 
 ### 🖥️ Backend
+- 🍃 Spring Boot (Java)
 - 🐘 Laravel (PHP)  
 - 🟢 Node.js  
 - ☕ JEE (Java Enterprise Edition)  
@@ -31,43 +33,34 @@ Passionné par la programmation et les nouvelles technologies, je m’investis d
 ### 📱 Mobile
 - 🤖 Android (Android Studio)
 
-### 🗄️ Bases de données
-- 🐬 MySQL  
+### 🗄️ Bases de données & Infrastructure
+- 🐬 MySQL / PostgreSQL
 - 🍃 MongoDB  
 - ⚡ Redis  
+- 🚀 Apache Kafka
+- 🐳 Docker
 - 🔥 Cassandra  
 - 🔗 Neo4j  
 - 🗃️ SQLite  
 
 ---
 
-## 🧠 Compétences
+## 📂 Projets principaux
 
-✔️ Développement d’APIs RESTful  
-✔️ Conception d’architectures backend  
-✔️ Gestion des bases de données relationnelles & NoSQL  
-✔️ Optimisation des performances  
-✔️ Développement d’applications full-stack  
-✔️ Développement mobile Android  
-✔️ Travail en équipe & méthodologies agiles  
+### 🔹 NORIVAL – Système Distribué d'Optimisation Logistique Temps Réel
+Application distribuée combinant une architecture événementielle, de la vision par ordinateur et de la recherche opérationnelle pour le pilotage multi-chantiers.
+
+**Contexte :** Stage – Société NORIVAL  
+**Période :** Août 2025 – Septembre 2025  
+**Stack :** Angular 17, Spring Boot 3 (Java), Python (IA/Computer Vision), PostgreSQL, Apache Kafka, Docker 
 
 ---
-
-## 📂 Projets principaux
 
 ### 🔹 SmartMind – Plateforme e-commerce
 Développement en équipe d’un site e-commerce moderne offrant une expérience utilisateur fluide et une gestion simplifiée des ventes en ligne.
 
 **Contexte :** Stage – Société INJAZ  
 **Période :** Février 2024 – Avril 2024  
-
----
-
-### 🔹 ProManage – Plateforme de gestion de projets
-Plateforme web complète dédiée à la planification, au suivi et à l’optimisation des projets.
-
-**Contexte :** Stage – Société NORIVAL  
-**Période :** Août 2025 – Septembre 2025  
 
 ---
 
@@ -95,7 +88,7 @@ Plateforme facilitant l’accès aux informations sur les hôtels et les formali
 
 ## 📫 Me contacter
 
-- 💼 **LinkedIn :** [https://linkedin.com/in/ton-profil ](https://www.linkedin.com/in/aymane-ouchchate-101a57275/) 
+- 💼 **LinkedIn :** [Aymane Ouchchate](https://www.linkedin.com/in/aymane-ouchchate-101a57275/) 
 - 📧 **Email :** aymane.ouchchate10@gmail.com  
 
 ---
