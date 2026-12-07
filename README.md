@@ -16,7 +16,7 @@
 
 - [Tr(a)uck](https://github.com/yassine-20042004/pfa_trauck) — Projet académique réalisé en équipe. Cette application web progressive aide à optimiser les tournées et à suivre la flotte en temps réel. Le projet utilise ASP.NET Core 8, React, SignalR, PostGIS et Docker.
 
-- **Wijhaa** — Portail d’information sur les voyages, développé avec Laravel et JavaScript. Il s’appuie sur des API externes pour présenter des informations sur les hôtels et les formalités de visa.
+- [Wijha](https://github.com/AymaneOuchchate/wijha) (juin 2025) — Portail d’information sur les voyages, développé avec Laravel et JavaScript. Il s’appuie sur des API externes pour présenter des informations sur les hôtels et les formalités de visa.
 
 ## Technologies
 
