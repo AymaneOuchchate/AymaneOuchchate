@@ -12,6 +12,10 @@
 - [ProManage](https://github.com/AymaneOuchchate/ProManage) — Application web de gestion de projet qui centralise la planification des tâches, le suivi de l’avancement et la coordination d’équipe.
 - [Jenkins Multibranch Pipeline](https://github.com/AymaneOuchchate/MultiBranchPipeLine-AymaneOuchchate) — Exercice de CI/CD avec Jenkins pour exécuter un pipeline sur plusieurs branches d’un projet Java.
 
+## Projet collaboratif
+
+- [Tr(a)uck](https://github.com/yassine-20042004/pfa_trauck) — Projet académique réalisé en équipe. Cette application web progressive aide à optimiser les tournées et à suivre la flotte en temps réel. Le projet utilise ASP.NET Core 8, React, SignalR, PostGIS et Docker.
+
 ## Technologies
 
 - **Back-end** — Java 17, Spring Boot, Java EE, ASP.NET Core et Python.
